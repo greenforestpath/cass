@@ -1,0 +1,13 @@
+{
+  "schema_version": 3,
+  "project_type": "capability",
+  "project_origin": "third_party",
+  "lifecycle_status": "incubating",
+  "summary": "Search Claude Code, Codex, OpenCode, and other coding-agent session histories through one local, provenance-preserving index.",
+  "use": "For a cited cross-agent handoff, run `cass pack \"QUERY\" --robot --refresh --workspace /absolute/project --max-tokens 4000`. For exact retrieval, use `cass search ... --robot --fields all`, then `cass view` or `cass expand`. Never run bare `cass`; it launches the interactive TUI.",
+  "proof": null,
+  "source": {
+    "relationship": "fork",
+    "upstream": "https://github.com/Dicklesworthstone/coding_agent_session_search"
+  }
+}
